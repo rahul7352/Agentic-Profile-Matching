@@ -1,0 +1,23 @@
+Jane Foster
+jane.foster@example.com | +91 9539363941 | Hyderabad
+
+SUMMARY
+Frontend engineer with 3+ years of experience building React applications for large user bases.
+
+EXPERIENCE
+Software Engineer (Frontend) — Aurora Commerce (Sep 2024 – Present)
+- Built and maintained a React and TypeScript component library adopted by 40 product teams, cutting UI delivery time by 37%
+- Raised front-end test coverage from 70% to 85% using Jest
+- Migrated legacy pages to React, improving Lighthouse performance score from 70 to 87
+- Partnered with design and product to ship 34 customer-facing features in React
+
+Frontend Developer — Ironwood Logistics (Oct 2023 – Jul 2024)
+- Maintained HTML/CSS templates and fixed 250+ cross-browser bugs
+- Built interactive pages with jQuery and JavaScript for internal tools used by 8k employees
+- Reduced bundle size by 28% by introducing webpack and code splitting
+
+SKILLS
+React, JavaScript, HTML, CSS, Git, TypeScript, Redux, Docker
+
+EDUCATION
+B.Tech Computer Science, Metro University (2015 – 2019)

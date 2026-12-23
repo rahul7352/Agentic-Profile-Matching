@@ -1,0 +1,11 @@
+Senior Java Backend Engineer
+
+Requirements:
+- 6+ years of experience
+- Java and Spring Boot microservices
+- Kafka event streaming
+- PostgreSQL
+
+Nice to have:
+- Kubernetes, AWS
+- Mentoring experience

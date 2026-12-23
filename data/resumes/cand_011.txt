@@ -1,0 +1,21 @@
+Nikhil Haddad
+nikhil.haddad@example.com | +91 9171048353 | Mumbai
+
+SUMMARY
+Frontend engineer with 1+ years of experience building React applications for large user bases.
+
+EXPERIENCE
+Frontend Developer — Cobalt Health (Aug 2025 – Present)
+- Migrated legacy pages to React, improving Lighthouse performance score from 54 to 90
+- Integrated GraphQL APIs and optimized React rendering, reducing page load time by 42%
+- Raised front-end test coverage from 42% to 85% using Jest
+
+PROJECTS
+- Personal portfolio built with React and Next.js
+- Open-source contributor to a React form library
+
+SKILLS
+React, JavaScript, HTML, CSS
+
+EDUCATION
+B.Tech Computer Science, National Institute of Technology (2016 – 2020)

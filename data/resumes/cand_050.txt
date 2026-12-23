@@ -1,0 +1,18 @@
+Vikram Tiwari
+vikram.tiwari@example.com | +91 9997167192 | Gurugram
+
+SUMMARY
+Data engineer with 2+ years of experience delivering reliable, well-tested software.
+
+EXPERIENCE
+Data Analyst — Aurora Commerce (Nov 2024 – Present)
+- Trained PyTorch models improving conversion prediction AUC from 0.69 to 0.84
+- Deployed NLP models for ticket triage, saving 280 analyst hours weekly
+- Built pandas and Spark pipelines processing 6M rows daily
+- Designed A/B tests that lifted retention by 51%
+
+SKILLS
+Python, pandas, PyTorch, Spark, SQL
+
+EDUCATION
+B.Tech Computer Science, State Engineering University (2015 – 2019)

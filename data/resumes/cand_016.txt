@@ -1,0 +1,22 @@
+Harsh Patel
+harsh.patel@example.com | +91 9860399385 | Remote
+
+SUMMARY
+Frontend engineer with 4+ years of experience delivering reliable, well-tested software.
+
+EXPERIENCE
+Software Engineer (Frontend) — Helix Data (Sep 2024 – Present)
+- Introduced lazy loading in Angular, reducing initial load time by 30%
+- Developed Angular modules for a B2B portal used by 40k customers
+- Wrote unit tests with Jasmine, raising coverage from 47% to 96%
+
+Frontend Developer — Orbit Systems (Oct 2022 – Aug 2024)
+- Wrote unit tests with Jasmine, raising coverage from 40% to 95%
+- Developed Angular modules for a B2B portal used by 17k customers
+- Introduced lazy loading in Angular, reducing initial load time by 33%
+
+SKILLS
+JavaScript, HTML, CSS, Git, TypeScript, React
+
+EDUCATION
+B.Tech Computer Science, State Engineering University (2014 – 2018)

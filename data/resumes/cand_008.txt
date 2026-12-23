@@ -1,0 +1,24 @@
+Neha Walker
+neha.walker@example.com | +91 9954003711 | Gurugram
+
+SUMMARY
+Devops engineer with 4+ years of experience delivering reliable, well-tested software.
+
+EXPERIENCE
+Site Reliability Engineer — Ironwood Logistics (Mar 2024 – Present)
+- Managed Kubernetes clusters running 80+ services
+- Built Jenkins and GitHub Actions CI/CD pipelines, cutting deploy time by 57%
+- Codified infrastructure with Terraform across 23 AWS accounts
+- Set up Docker-based build and monitoring stacks
+
+DevOps Engineer — Summit Learning (Apr 2022 – Feb 2024)
+- Set up Docker-based build and monitoring stacks
+- Codified infrastructure with Terraform across 8 AWS accounts
+- Built Jenkins and GitHub Actions CI/CD pipelines, cutting deploy time by 21%
+- Managed Kubernetes clusters running 380+ services
+
+SKILLS
+Kubernetes, Docker, Terraform, AWS, Jenkins, CI/CD
+
+EDUCATION
+B.Tech Computer Science, State Engineering University (2013 – 2017)

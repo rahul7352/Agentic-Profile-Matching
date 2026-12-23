@@ -1,0 +1,28 @@
+Rohan Sharma
+rohan.sharma@example.com | +91 9753207458 | Bengaluru
+
+SUMMARY
+Frontend engineer with 5+ years of experience building React applications for large user bases.
+
+EXPERIENCE
+Senior Full Stack Engineer — Kestrel Software (Apr 2024 – Present)
+- Implemented state management with Redux for a dashboard serving 3k daily users
+- Partnered with design and product to ship 26 customer-facing features in React
+- Led accessibility (WCAG) improvements across the checkout flow built in React
+
+Software Engineer — Nimbus Labs (Jun 2023 – Mar 2024)
+- Added CI/CD pipelines cutting release time by 58%
+- Designed a GraphQL gateway in Node.js merging 25 services
+- Built Node.js REST APIs handling 4k requests per minute
+
+Full Stack Developer — Lumen Digital (Mar 2021 – May 2023)
+- Built and maintained a React component library adopted by 12 product teams, cutting UI delivery time by 50%
+- Led accessibility (WCAG) improvements across the checkout flow built in React
+- Implemented state management with Redux for a dashboard serving 37k daily users
+- Migrated legacy pages to React, improving Lighthouse performance score from 40 to 90
+
+SKILLS
+React, Node.js, SQL, JavaScript, Git, AWS, Redux, GraphQL, Kubernetes
+
+EDUCATION
+B.Tech Computer Science, State Engineering University (2011 – 2015)

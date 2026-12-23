@@ -1,0 +1,68 @@
+digraph G { rankdir=TB; nodesep=0.35; ranksep=0.5; fontname="Helvetica"; node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11]; edge [fontname="Helvetica", fontsize=9];
+"__start__" [label="START", shape=oval, fillcolor="#e5e7eb"];
+"parse_jd" [label="parse_jd", fillcolor="#dbeafe"];
+"extract_requirements" [label="extract_requirements", fillcolor="#dbeafe"];
+"search_resumes" [label="search_resumes", fillcolor="#dbeafe"];
+"rank_candidates" [label="rank_candidates", fillcolor="#dbeafe"];
+"ask_for_criteria" [label="ask_for_criteria", fillcolor="#dcfce7"];
+"generate_report" [label="generate_report", fillcolor="#dbeafe"];
+"human_feedback" [label="human_feedback", fillcolor="#fde2e2", penwidth=2, shape=box3d];
+"classify_intent" [label="classify_intent", fillcolor="#dcfce7"];
+"apply_refinement" [label="apply_refinement", fillcolor="#dcfce7"];
+"compare_node" [label="compare_node", fillcolor="#dcfce7"];
+"explain_node" [label="explain_node", fillcolor="#dcfce7"];
+"candidate_node" [label="candidate_node", fillcolor="#dcfce7"];
+"deep_dispatch" [label="deep_dispatch", fillcolor="#fef3c7"];
+"analyze_candidate" [label="analyze_candidate", fillcolor="#fef3c7"];
+"collect_deep" [label="collect_deep", fillcolor="#fef3c7"];
+"final_gate" [label="final_gate", fillcolor="#fef3c7"];
+"final_recommendation" [label="final_recommendation", fillcolor="#fef3c7"];
+"chat_node" [label="chat_node", fillcolor="#dcfce7"];
+"finalize" [label="finalize", fillcolor="#fef3c7"];
+"lookup_node" [label="lookup_node", fillcolor="#dcfce7"];
+"exclude_node" [label="exclude_node", fillcolor="#dcfce7"];
+"__end__" [label="END", shape=oval, fillcolor="#e5e7eb"];
+"__start__" -> "parse_jd" [label="", color="#111827"];
+"analyze_candidate" -> "collect_deep" [label="", color="#111827"];
+"apply_refinement" -> "human_feedback" [label="no change", style=dashed, color="#6b7280"];
+"apply_refinement" -> "search_resumes" [label="requirements
+changed", style=dashed, color="#6b7280"];
+"ask_for_criteria" -> "human_feedback" [label="", color="#111827"];
+"candidate_node" -> "human_feedback" [label="", color="#111827"];
+"chat_node" -> "human_feedback" [label="", color="#111827"];
+"classify_intent" -> "apply_refinement" [label="refine /
+new_search", style=dashed, color="#6b7280"];
+"classify_intent" -> "candidate_node" [label="candidate /
+interview", style=dashed, color="#6b7280"];
+"classify_intent" -> "chat_node" [label="chat / help", style=dashed, color="#6b7280"];
+"classify_intent" -> "compare_node" [label="compare", style=dashed, color="#6b7280"];
+"classify_intent" -> "deep_dispatch" [label="deep_dive", style=dashed, color="#6b7280"];
+"classify_intent" -> "exclude_node" [label="exclude /
+restore", style=dashed, color="#6b7280"];
+"classify_intent" -> "explain_node" [label="explain", style=dashed, color="#6b7280"];
+"classify_intent" -> "final_gate" [label="final", style=dashed, color="#6b7280"];
+"classify_intent" -> "finalize" [label="finish", style=dashed, color="#6b7280"];
+"classify_intent" -> "generate_report" [label="show", style=dashed, color="#6b7280"];
+"classify_intent" -> "lookup_node" [label="lookup", style=dashed, color="#6b7280"];
+"collect_deep" -> "final_recommendation" [label="pending final", style=dashed, color="#6b7280"];
+"collect_deep" -> "generate_report" [label="round 2 only", style=dashed, color="#6b7280"];
+"compare_node" -> "human_feedback" [label="", color="#111827"];
+"deep_dispatch" -> "analyze_candidate" [label="Send × N
+(parallel)", style=dashed, color="#6b7280"];
+"exclude_node" -> "human_feedback" [label="no change", style=dashed, color="#6b7280"];
+"exclude_node" -> "rank_candidates" [label="changed", style=dashed, color="#6b7280"];
+"explain_node" -> "human_feedback" [label="", color="#111827"];
+"extract_requirements" -> "ask_for_criteria" [label="nothing parsed", style=dashed, color="#6b7280"];
+"extract_requirements" -> "search_resumes" [label="criteria found", style=dashed, color="#6b7280"];
+"final_gate" -> "deep_dispatch" [label="needs round 2", style=dashed, color="#6b7280"];
+"final_gate" -> "final_recommendation" [label="analyses ready", style=dashed, color="#6b7280"];
+"final_recommendation" -> "generate_report" [label="", color="#111827"];
+"generate_report" -> "human_feedback" [label="", color="#111827"];
+"human_feedback" -> "classify_intent" [label="", color="#111827"];
+"lookup_node" -> "human_feedback" [label="", color="#111827"];
+"parse_jd" -> "extract_requirements" [label="", color="#111827"];
+"rank_candidates" -> "generate_report" [label="", color="#111827"];
+"search_resumes" -> "rank_candidates" [label="", color="#111827"];
+"finalize" -> "__end__" [label="", color="#111827"];
+subgraph cluster_legend { label="Legend"; fontsize=10; style=dashed; l1 [label="Part A: pipeline", fillcolor="#dbeafe"]; l2 [label="Part B: interactive", fillcolor="#dcfce7"]; l3 [label="Part C: multi-round / decisions", fillcolor="#fef3c7"]; l4 [label="human-in-the-loop interrupt()", fillcolor="#fde2e2", shape=box3d]; l1->l2->l3->l4 [style=invis]; }
+}

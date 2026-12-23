@@ -1,0 +1,23 @@
+Vikram Bennett
+vikram.bennett@example.com | +91 9157912673 | Bengaluru
+
+SUMMARY
+Data engineer with 3+ years of experience delivering reliable, well-tested software.
+
+EXPERIENCE
+Data Scientist — BlueFin Tech (2026 – Present)
+- Designed A/B tests that lifted retention by 47%
+- Built pandas and Spark pipelines processing 15M rows daily
+- Trained PyTorch models improving conversion prediction AUC from 0.41 to 0.82
+
+Data Analyst — Pioneer Cloud (2022 – 2025)
+- Deployed NLP models for ticket triage, saving 150 analyst hours weekly
+- Designed A/B tests that lifted retention by 16%
+- Trained PyTorch models improving conversion prediction AUC from 0.60 to 0.95
+- Built pandas and Spark pipelines processing 28M rows daily
+
+SKILLS
+Python, pandas, PyTorch, Spark, SQL
+
+EDUCATION
+B.Tech Computer Science, Metro University (2015 – 2019)

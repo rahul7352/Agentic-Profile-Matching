@@ -1,0 +1,22 @@
+Liam Banerjee
+liam.banerjee@example.com | +91 9632011280 | Remote
+
+SUMMARY
+Frontend engineer with 4+ years of experience building React.js applications for large user bases.
+
+EXPERIENCE
+Software Engineer (Frontend) — Helix Data (Feb 2023 – Present)
+- Led accessibility (WCAG) improvements across the checkout flow built in React.js
+- Raised front-end test coverage from 63% to 90% using Jest and React Testing Library
+- Partnered with design and product to ship 19 customer-facing features in React.js
+
+Frontend Developer — Vertex Mobility (May 2022 – Jan 2023)
+- Migrated legacy pages to React.js, improving Lighthouse performance score from 57 to 80
+- Integrated REST APIs and optimized React.js rendering, reducing page load time by 34%
+- Implemented state management with Context API for a dashboard serving 19k daily users
+
+SKILLS
+React.js, JavaScript, CSS, Git, TypeScript, AWS, Kubernetes
+
+EDUCATION
+B.Tech Computer Science, City Institute of Technology (2012 – 2016)

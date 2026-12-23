@@ -1,0 +1,28 @@
+Nisha Mehta
+nisha.mehta@example.com | +91 9917989480 | Hyderabad
+
+SUMMARY
+Python engineer with 7+ years of experience delivering reliable, well-tested software.
+
+EXPERIENCE
+Senior Backend Engineer — Meridian Bank Tech (May 2021 – Present)
+- Built Django REST APIs serving 34k daily active users
+- Deployed services on AWS with Terraform and Docker
+- Automated ETL jobs with Airflow processing 190GB daily
+
+Backend Engineer — Zephyr Analytics (Jun 2020 – Apr 2021)
+- Automated ETL jobs with Airflow processing 160GB daily
+- Deployed services on AWS with Terraform and Docker
+- Implemented FastAPI services with Redis caching, cutting latency by 26%
+
+Python Developer — Polaris Travel (Apr 2019 – Apr 2020)
+- Automated ETL jobs with Airflow processing 100GB daily
+- Implemented FastAPI services with Redis caching, cutting latency by 50%
+- Built Django REST APIs serving 9k daily active users
+- Deployed services on AWS with Terraform and Docker
+
+SKILLS
+Python, Django, PostgreSQL, Redis, AWS
+
+EDUCATION
+B.Tech Computer Science, City Institute of Technology (2010 – 2014)

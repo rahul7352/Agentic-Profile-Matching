@@ -1,0 +1,29 @@
+Kunal Tanaka
+kunal.tanaka@example.com | +91 9194160941 | Bengaluru
+
+SUMMARY
+Devops engineer with 6+ years of experience delivering reliable, well-tested software.
+
+EXPERIENCE
+Senior DevOps Engineer — Kestrel Software (Apr 2025 – Present)
+- Managed Kubernetes clusters running 250+ services
+- Set up Docker-based build and monitoring stacks
+- Built Jenkins and GitHub Actions CI/CD pipelines, cutting deploy time by 21%
+- Codified infrastructure with Terraform across 10 AWS accounts
+
+Site Reliability Engineer — Ironwood Logistics (Jul 2021 – Feb 2025)
+- Reduced cloud spend by 36% through right-sizing and autoscaling
+- Built Jenkins and GitHub Actions CI/CD pipelines, cutting deploy time by 49%
+- Codified infrastructure with Terraform across 29 AWS accounts
+- Set up Docker-based build and monitoring stacks
+
+DevOps Engineer — Helix Data (May 2020 – Apr 2021)
+- Set up Docker-based build and monitoring stacks
+- Managed Kubernetes clusters running 160+ services
+- Built Jenkins and GitHub Actions CI/CD pipelines, cutting deploy time by 24%
+
+SKILLS
+Kubernetes, Docker, Terraform, AWS, Jenkins, CI/CD
+
+EDUCATION
+B.Tech Computer Science, City Institute of Technology (2012 – 2016)

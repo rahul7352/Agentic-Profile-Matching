@@ -1,0 +1,19 @@
+Senior React Engineer
+
+About the role:
+We are hiring a Senior React Engineer to own the customer-facing web app of our fintech platform.
+
+Responsibilities:
+- Build and ship features in React and TypeScript
+- Integrate GraphQL APIs and optimise rendering performance
+- Mentor engineers and review code
+
+Requirements:
+- 5+ years of frontend experience
+- 3+ years of React experience
+- Strong TypeScript and Jest testing skills
+- Bachelor's degree in Computer Science or equivalent
+
+Nice to have:
+- Next.js, AWS
+- Experience with Kubernetes

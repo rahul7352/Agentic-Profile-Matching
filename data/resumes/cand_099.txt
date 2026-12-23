@@ -1,0 +1,23 @@
+Riya Walker
+riya.walker@example.com | +91 9819713745 | Pune
+
+SUMMARY
+Frontend engineer with 4+ years of experience building React applications for large user bases.
+
+EXPERIENCE
+Software Engineer (Frontend) — Pioneer Cloud (2024 – Present)
+- Led accessibility (WCAG) improvements across the checkout flow built in React
+- Built and maintained a React and TypeScript component library adopted by 31 product teams, cutting UI delivery time by 30%
+- Implemented state management with Redux for a dashboard serving 14k daily users
+- Partnered with design and product to ship 9 customer-facing features in React
+
+Frontend Developer — Helix Data (2022 – 2023)
+- Built interactive pages with jQuery and JavaScript for internal tools used by 13k employees
+- Reduced bundle size by 47% by introducing webpack and code splitting
+- Maintained HTML/CSS templates and fixed 60+ cross-browser bugs
+
+SKILLS
+React, JavaScript, HTML, CSS, Git, TypeScript, Next.js, Kubernetes, Docker, Redux
+
+EDUCATION
+B.Tech Computer Science, Metro University (2014 – 2018)

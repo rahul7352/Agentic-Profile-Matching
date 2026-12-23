@@ -1,0 +1,14 @@
+langgraph>=1.0,<1.1
+langgraph-sdk<0.4
+langchain-core>=1.0
+pydantic>=2
+pypdf
+python-docx
+reportlab
+scikit-learn
+pandas
+streamlit
+pytest
+cohere          # demo provider: LLM routing/analysis + embeddings
+openai          # optional alternative provider
+numpy
