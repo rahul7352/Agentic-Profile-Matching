@@ -1,0 +1,29 @@
+Varun Chatterjee
+varun.chatterjee@example.com | +91 9259005198 | Hyderabad
+
+SUMMARY
+Java engineer with 6+ years of experience delivering reliable, well-tested software.
+
+EXPERIENCE
+Senior Backend Engineer — Orbit Systems (Jan 2023 – Present)
+- Mentored 13 junior engineers and led design reviews
+- Containerised services with Docker and deployed to AWS, achieving 99.9% uptime
+- Designed Spring Boot microservices processing 33k transactions per hour
+
+Software Engineer — Ironwood Logistics (May 2021 – Oct 2022)
+- Mentored 10 junior engineers and led design reviews
+- Built Kafka event pipelines with exactly-once delivery for 5 services
+- Containerised services with Docker and deployed to AWS, achieving 99.9% uptime
+- Tuned PostgreSQL queries, reducing p95 latency by 55%
+
+Java Developer — BlueFin Tech (Mar 2020 – Apr 2021)
+- Mentored 26 junior engineers and led design reviews
+- Built Kafka event pipelines with exactly-once delivery for 14 services
+- Containerised services with Docker and deployed to AWS, achieving 99.9% uptime
+- Tuned PostgreSQL queries, reducing p95 latency by 45%
+
+SKILLS
+Java, Spring Boot, PostgreSQL, Kafka, Docker, Git
+
+EDUCATION
+B.Tech Computer Science, City Institute of Technology (2011 – 2015)

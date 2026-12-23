@@ -1,0 +1,22 @@
+Olivia Sinha
+olivia.sinha@example.com | +91 9266397747 | Mumbai
+
+SUMMARY
+Frontend engineer with 4+ years of experience delivering reliable, well-tested software.
+
+EXPERIENCE
+Software Engineer (Frontend) — Pioneer Cloud (Aug 2024 – Present)
+- Developed Vue.js single-page apps serving 16k monthly users
+- Built reusable Vue components and Vuex stores, cutting duplicate code by 34%
+- Improved Core Web Vitals, raising Lighthouse score from 62 to 87
+
+Frontend Developer — BlueFin Tech (Jan 2022 – Jun 2024)
+- Built reusable Vue components and Vuex stores, cutting duplicate code by 43%
+- Improved Core Web Vitals, raising Lighthouse score from 40 to 81
+- Developed Vue.js single-page apps serving 35k monthly users
+
+SKILLS
+JavaScript, HTML, CSS, Git, TypeScript
+
+EDUCATION
+B.Tech Computer Science, Metro University (2013 – 2017)

@@ -1,0 +1,22 @@
+Karthik Sharma
+karthik.sharma@example.com | +91 9613235872 | Gurugram
+
+SUMMARY
+Frontend engineer with 4+ years of experience building React applications for large user bases.
+
+EXPERIENCE
+Software Engineer (Frontend) — Sapphire Media (Jan 2025 – Present)
+- Integrated GraphQL APIs and optimized React rendering, reducing page load time by 54%
+- Led accessibility (WCAG) improvements across the checkout flow built in React
+- Partnered with design and product to ship 33 customer-facing features in React
+
+Frontend Developer — Orbit Systems (Apr 2022 – Dec 2024)
+- Maintained HTML/CSS templates and fixed 310+ cross-browser bugs
+- Reduced bundle size by 29% by introducing webpack and code splitting
+- Built interactive pages with jQuery and JavaScript for internal tools used by 10k employees
+
+SKILLS
+React, JavaScript, HTML, CSS, Git, TypeScript, Docker, AWS, Redux
+
+EDUCATION
+B.Tech Computer Science, City Institute of Technology (2013 – 2017)

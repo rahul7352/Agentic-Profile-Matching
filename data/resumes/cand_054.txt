@@ -1,0 +1,22 @@
+Nisha Bhatt
+nisha.bhatt@example.com | +91 9109766080 | Chennai
+
+SUMMARY
+Frontend engineer with 2+ years of experience building React applications for large user bases.
+
+EXPERIENCE
+Software Engineer (Frontend) — Vertex Mobility (Nov 2024 – Present)
+- Led accessibility (WCAG) improvements across the checkout flow built in React
+- Implemented state management with Context API for a dashboard serving 19k daily users
+- Migrated legacy pages to React, improving Lighthouse performance score from 58 to 82
+- Built and maintained a React and TypeScript component library adopted by 40 product teams, cutting UI delivery time by 26%
+
+PROJECTS
+- Personal portfolio built with React and Next.js
+- Open-source contributor to a React form library
+
+SKILLS
+React, JavaScript, HTML, CSS, TypeScript
+
+EDUCATION
+B.Tech Computer Science, City Institute of Technology (2014 – 2018)

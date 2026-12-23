@@ -1,0 +1,902 @@
+{
+ "cand_001": {
+  "name": "Liam Banerjee",
+  "archetype": "react_variant",
+  "format": "txt",
+  "react_years": 4.58,
+  "total_years": 4.58,
+  "typescript_evidence": false,
+  "relevance": 1
+ },
+ "cand_002": {
+  "name": "Aditya Costa",
+  "archetype": "junior_react",
+  "format": "txt",
+  "react_years": 2.08,
+  "total_years": 2.08,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_003": {
+  "name": "Sanjay Haddad",
+  "archetype": "undated_react",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 0,
+  "typescript_evidence": true,
+  "relevance": 0
+ },
+ "cand_004": {
+  "name": "Siddharth Hassan",
+  "archetype": "python_backend",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 3.08,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_005": {
+  "name": "Mia Tanaka",
+  "archetype": "python_backend",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 4.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_006": {
+  "name": "Amit Mehta",
+  "archetype": "python_backend",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 4.0,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_007": {
+  "name": "Kunal Bhatt",
+  "archetype": "mid_react",
+  "format": "pdf",
+  "react_years": 4.92,
+  "total_years": 4.92,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_008": {
+  "name": "Neha Walker",
+  "archetype": "devops",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 4.67,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_009": {
+  "name": "Nikhil Sharma",
+  "archetype": "python_backend",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 7.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_010": {
+  "name": "Siddharth Lopez",
+  "archetype": "strong_react",
+  "format": "pdf",
+  "react_years": 8.58,
+  "total_years": 8.58,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_011": {
+  "name": "Nikhil Haddad",
+  "archetype": "junior_react",
+  "format": "txt",
+  "react_years": 1.33,
+  "total_years": 1.33,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_012": {
+  "name": "John Mitchell",
+  "archetype": "strong_react",
+  "format": "docx",
+  "react_years": 5.0,
+  "total_years": 5.75,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_013": {
+  "name": "Mohit Agarwal",
+  "archetype": "fullstack_react",
+  "format": "txt",
+  "react_years": 6.92,
+  "total_years": 8.92,
+  "typescript_evidence": false,
+  "relevance": 1
+ },
+ "cand_014": {
+  "name": "Rahul Patel",
+  "archetype": "java_backend",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 7.58,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_015": {
+  "name": "Pallavi Patel",
+  "archetype": "junior_react",
+  "format": "docx",
+  "react_years": 1.0,
+  "total_years": 1.0,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_016": {
+  "name": "Harsh Patel",
+  "archetype": "vue_angular",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 4.17,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_017": {
+  "name": "Nisha Nguyen",
+  "archetype": "junior_react",
+  "format": "docx",
+  "react_years": 2.17,
+  "total_years": 2.17,
+  "typescript_evidence": true,
+  "relevance": 0
+ },
+ "cand_018": {
+  "name": "Shruti Tanaka",
+  "archetype": "react_native",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 4.67,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_019": {
+  "name": "Varun Chatterjee",
+  "archetype": "java_backend",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 6.58,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_020": {
+  "name": "Nisha Mehta",
+  "archetype": "python_backend",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 7.58,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_021": {
+  "name": "Omar Mehta",
+  "archetype": "vue_angular",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 6.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_022": {
+  "name": "Karthik Sharma",
+  "archetype": "strong_react",
+  "format": "txt",
+  "react_years": 1.92,
+  "total_years": 4.67,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_023": {
+  "name": "Mia Menon",
+  "archetype": "vue_angular",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 3.33,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_024": {
+  "name": "Vikram Reddy",
+  "archetype": "react_stuffer",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 3.58,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_025": {
+  "name": "Jane Foster",
+  "archetype": "mid_react",
+  "format": "txt",
+  "react_years": 2.25,
+  "total_years": 3.08,
+  "typescript_evidence": true,
+  "relevance": 0
+ },
+ "cand_026": {
+  "name": "Mohit Lopez",
+  "archetype": "vue_angular",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 6.75,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_027": {
+  "name": "Daniel Novak",
+  "archetype": "strong_react",
+  "format": "txt",
+  "react_years": 7.5,
+  "total_years": 7.5,
+  "typescript_evidence": false,
+  "relevance": 1
+ },
+ "cand_028": {
+  "name": "Aditya Chopra",
+  "archetype": "react_variant",
+  "format": "txt",
+  "react_years": 4.92,
+  "total_years": 4.92,
+  "typescript_evidence": false,
+  "relevance": 1
+ },
+ "cand_029": {
+  "name": "Arjun Keller",
+  "archetype": "mid_react",
+  "format": "pdf",
+  "react_years": 0.92,
+  "total_years": 3.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_030": {
+  "name": "Hannah Das",
+  "archetype": "devops",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 10.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_031": {
+  "name": "Gaurav Kapoor",
+  "archetype": "career_gap_react",
+  "format": "pdf",
+  "react_years": 7.67,
+  "total_years": 7.67,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_032": {
+  "name": "Chloe Costa",
+  "archetype": "java_backend",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 4.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_033": {
+  "name": "Varun Lindberg",
+  "archetype": "react_native",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 3.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_034": {
+  "name": "Sneha Desai",
+  "archetype": "fullstack_react",
+  "format": "txt",
+  "react_years": 1.92,
+  "total_years": 3.33,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_035": {
+  "name": "Vikram Lopez",
+  "archetype": "data_ml",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 5.75,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_036": {
+  "name": "Siddharth Tiwari",
+  "archetype": "undated_react",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 0,
+  "typescript_evidence": true,
+  "relevance": 0
+ },
+ "cand_037": {
+  "name": "Aarav Silva",
+  "archetype": "career_gap_react",
+  "format": "docx",
+  "react_years": 5.0,
+  "total_years": 5.83,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_038": {
+  "name": "Pallavi Tiwari",
+  "archetype": "data_ml",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 5.08,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_039": {
+  "name": "Lucas Sharma",
+  "archetype": "fullstack_react",
+  "format": "docx",
+  "react_years": 3.5,
+  "total_years": 4.5,
+  "typescript_evidence": false,
+  "relevance": 1
+ },
+ "cand_040": {
+  "name": "Ishita Mehta",
+  "archetype": "junior_react",
+  "format": "pdf",
+  "react_years": 1.92,
+  "total_years": 1.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_041": {
+  "name": "Sneha Verma",
+  "archetype": "mid_react",
+  "format": "pdf",
+  "react_years": 3.92,
+  "total_years": 3.92,
+  "typescript_evidence": false,
+  "relevance": 1
+ },
+ "cand_042": {
+  "name": "Sara Lopez",
+  "archetype": "data_ml",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 4.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_043": {
+  "name": "Pallavi Chopra",
+  "archetype": "react_variant",
+  "format": "txt",
+  "react_years": 1.83,
+  "total_years": 4.25,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_044": {
+  "name": "Rahul Bose",
+  "archetype": "fullstack_react",
+  "format": "pdf",
+  "react_years": 5.92,
+  "total_years": 7.92,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_045": {
+  "name": "Divya Sharma",
+  "archetype": "react_variant",
+  "format": "pdf",
+  "react_years": 7.92,
+  "total_years": 7.92,
+  "typescript_evidence": false,
+  "relevance": 1
+ },
+ "cand_046": {
+  "name": "Amit Desai",
+  "archetype": "strong_react",
+  "format": "docx",
+  "react_years": 3.92,
+  "total_years": 8.92,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_047": {
+  "name": "Daniel Chopra",
+  "archetype": "career_gap_react",
+  "format": "docx",
+  "react_years": 8.08,
+  "total_years": 8.08,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_048": {
+  "name": "Pallavi Menon",
+  "archetype": "strong_react",
+  "format": "docx",
+  "react_years": 4.67,
+  "total_years": 4.67,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_049": {
+  "name": "Olivia Sinha",
+  "archetype": "vue_angular",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 4.83,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_050": {
+  "name": "Vikram Tiwari",
+  "archetype": "data_ml",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 2.08,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_051": {
+  "name": "Riya Silva",
+  "archetype": "react_native",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 8.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_052": {
+  "name": "Rohan Sharma",
+  "archetype": "fullstack_react",
+  "format": "txt",
+  "react_years": 4.92,
+  "total_years": 5.75,
+  "typescript_evidence": false,
+  "relevance": 1
+ },
+ "cand_053": {
+  "name": "Yusuf Haddad",
+  "archetype": "fullstack_react",
+  "format": "pdf",
+  "react_years": 4.0,
+  "total_years": 5.67,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_054": {
+  "name": "Nisha Bhatt",
+  "archetype": "junior_react",
+  "format": "txt",
+  "react_years": 2.08,
+  "total_years": 2.08,
+  "typescript_evidence": true,
+  "relevance": 0
+ },
+ "cand_055": {
+  "name": "Vikram Bennett",
+  "archetype": "data_ml",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 4.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_056": {
+  "name": "Neha Okafor",
+  "archetype": "react_stuffer",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 4.67,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_057": {
+  "name": "Sara Walker",
+  "archetype": "react_stuffer",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 3.67,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_058": {
+  "name": "John Carter",
+  "archetype": "java_backend",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 5.58,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_059": {
+  "name": "Priya Nair",
+  "archetype": "java_backend",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 12.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_060": {
+  "name": "Mia Tiwari",
+  "archetype": "python_backend",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 7.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_061": {
+  "name": "Siddharth Kulkarni",
+  "archetype": "react_native",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 4.5,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_062": {
+  "name": "Siddharth Costa",
+  "archetype": "vue_angular",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 4.0,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_063": {
+  "name": "Yusuf Sharma",
+  "archetype": "react_variant",
+  "format": "pdf",
+  "react_years": 3.92,
+  "total_years": 3.92,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_064": {
+  "name": "Sofia Das",
+  "archetype": "react_stuffer",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 3.83,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_065": {
+  "name": "Mateo Mehta",
+  "archetype": "java_backend",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 9.67,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_066": {
+  "name": "Tanvi Reddy",
+  "archetype": "mid_react",
+  "format": "docx",
+  "react_years": 4.92,
+  "total_years": 4.92,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_067": {
+  "name": "Mohit Joshi",
+  "archetype": "devops",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 5.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_068": {
+  "name": "Leila Lindberg",
+  "archetype": "react_stuffer",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 4.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_069": {
+  "name": "Leila Bennett",
+  "archetype": "mid_react",
+  "format": "docx",
+  "react_years": 3.17,
+  "total_years": 3.17,
+  "typescript_evidence": false,
+  "relevance": 1
+ },
+ "cand_070": {
+  "name": "Rohan Verma",
+  "archetype": "strong_react",
+  "format": "docx",
+  "react_years": 6.17,
+  "total_years": 6.17,
+  "typescript_evidence": false,
+  "relevance": 1
+ },
+ "cand_071": {
+  "name": "Siddharth Sharma",
+  "archetype": "data_ml",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 7.83,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_072": {
+  "name": "Kunal Tanaka",
+  "archetype": "devops",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 6.33,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_073": {
+  "name": "Hannah Haddad",
+  "archetype": "devops",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 7.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_074": {
+  "name": "Mohit Das",
+  "archetype": "python_backend",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 7.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_075": {
+  "name": "Nikhil Tanaka",
+  "archetype": "junior_react",
+  "format": "txt",
+  "react_years": 1.0,
+  "total_years": 1.0,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_076": {
+  "name": "Sneha Sharma",
+  "archetype": "mid_react",
+  "format": "docx",
+  "react_years": 3.33,
+  "total_years": 3.33,
+  "typescript_evidence": false,
+  "relevance": 1
+ },
+ "cand_077": {
+  "name": "Omar Kapoor",
+  "archetype": "java_backend",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 4.25,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_078": {
+  "name": "Pallavi Lopez",
+  "archetype": "data_ml",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 7.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_079": {
+  "name": "Deepa Lindberg",
+  "archetype": "vue_angular",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 6.83,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_080": {
+  "name": "Sneha Ghosh",
+  "archetype": "java_backend",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 9.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_081": {
+  "name": "Kunal Patel",
+  "archetype": "data_ml",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 7.5,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_082": {
+  "name": "Aditya Iyer",
+  "archetype": "react_variant",
+  "format": "pdf",
+  "react_years": 4.75,
+  "total_years": 4.75,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_083": {
+  "name": "Sara Joshi",
+  "archetype": "strong_react",
+  "format": "txt",
+  "react_years": 5.83,
+  "total_years": 5.83,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_084": {
+  "name": "Neha Menon",
+  "archetype": "vue_angular",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 5.67,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_085": {
+  "name": "Neha Lindberg",
+  "archetype": "vue_angular",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 5.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_086": {
+  "name": "Sofia Gupta",
+  "archetype": "strong_react",
+  "format": "pdf",
+  "react_years": 7.92,
+  "total_years": 10.92,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_087": {
+  "name": "Manish Saxena",
+  "archetype": "strong_react",
+  "format": "pdf",
+  "react_years": 8.92,
+  "total_years": 8.92,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_088": {
+  "name": "Priya Malhotra",
+  "archetype": "junior_react",
+  "format": "docx",
+  "react_years": 1.67,
+  "total_years": 1.67,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_089": {
+  "name": "Manish Verma",
+  "archetype": "career_gap_react",
+  "format": "docx",
+  "react_years": 6.92,
+  "total_years": 6.92,
+  "typescript_evidence": false,
+  "relevance": 1
+ },
+ "cand_090": {
+  "name": "Liam Reddy",
+  "archetype": "strong_react",
+  "format": "docx",
+  "react_years": 6.75,
+  "total_years": 6.75,
+  "typescript_evidence": false,
+  "relevance": 1
+ },
+ "cand_091": {
+  "name": "Mateo Bhatt",
+  "archetype": "java_backend",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 8.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_092": {
+  "name": "Sanjay Saxena",
+  "archetype": "react_native",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 4.0,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_093": {
+  "name": "Kunal Joshi",
+  "archetype": "strong_react",
+  "format": "txt",
+  "react_years": 3.0,
+  "total_years": 6.67,
+  "typescript_evidence": true,
+  "relevance": 2
+ },
+ "cand_094": {
+  "name": "Grace Patel",
+  "archetype": "java_backend",
+  "format": "docx",
+  "react_years": 0,
+  "total_years": 4.17,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_095": {
+  "name": "Daniel Sinha",
+  "archetype": "strong_react",
+  "format": "docx",
+  "react_years": 4.08,
+  "total_years": 6.08,
+  "typescript_evidence": false,
+  "relevance": 1
+ },
+ "cand_096": {
+  "name": "Kunal Iyer",
+  "archetype": "strong_react",
+  "format": "docx",
+  "react_years": 4.83,
+  "total_years": 4.83,
+  "typescript_evidence": false,
+  "relevance": 1
+ },
+ "cand_097": {
+  "name": "Siddharth Walker",
+  "archetype": "python_backend",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 5.25,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_098": {
+  "name": "Grace Keller",
+  "archetype": "vue_angular",
+  "format": "pdf",
+  "react_years": 0,
+  "total_years": 7.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ },
+ "cand_099": {
+  "name": "Riya Walker",
+  "archetype": "mid_react",
+  "format": "txt",
+  "react_years": 2.92,
+  "total_years": 4.92,
+  "typescript_evidence": true,
+  "relevance": 0
+ },
+ "cand_100": {
+  "name": "Ishita Mishra",
+  "archetype": "react_stuffer",
+  "format": "txt",
+  "react_years": 0,
+  "total_years": 4.92,
+  "typescript_evidence": false,
+  "relevance": 0
+ }
+}

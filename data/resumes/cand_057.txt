@@ -1,0 +1,22 @@
+Sara Walker
+sara.walker@example.com | +91 9831987502 | Bengaluru
+
+SUMMARY
+Senior React expert with 10+ years of React, ReactJS and TypeScript experience building enterprise UIs.
+
+EXPERIENCE
+Software Engineer — Meridian Bank Tech (Nov 2024 – Present)
+- Designed Spring Boot microservices processing 14k transactions per hour
+- Built Kafka event pipelines with exactly-once delivery for 12 services
+- Tuned PostgreSQL queries, reducing p95 latency by 16%
+
+Java Developer — Vertex Mobility (Apr 2023 – Oct 2024)
+- Wrote and maintained SQL reports for 32 stakeholders
+- Provided L2 support, resolving 90+ tickets monthly
+- Documented release processes and coordinated 7 deployments
+
+SKILLS
+Java, Spring Boot, SQL, Git, React, ReactJS, React.js, TypeScript, Redux, GraphQL, Next.js, Jest, Kubernetes
+
+EDUCATION
+B.Tech Computer Science, State Engineering University (2013 – 2017)

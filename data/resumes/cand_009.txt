@@ -1,0 +1,28 @@
+Nikhil Sharma
+nikhil.sharma@example.com | +91 9301599579 | Hyderabad
+
+SUMMARY
+Python engineer with 5+ years of experience delivering reliable, well-tested software.
+
+EXPERIENCE
+Senior Backend Engineer — Zephyr Analytics (2025 – Present)
+- Deployed services on AWS with Terraform and Docker
+- Implemented FastAPI services with Redis caching, cutting latency by 54%
+- Automated ETL jobs with Airflow processing 70GB daily
+
+Backend Engineer — Summit Learning (2023 – 2024)
+- Automated ETL jobs with Airflow processing 330GB daily
+- Deployed services on AWS with Terraform and Docker
+- Built Django REST APIs serving 21k daily active users
+- Implemented FastAPI services with Redis caching, cutting latency by 44%
+
+Python Developer — BlueFin Tech (2019 – 2022)
+- Automated ETL jobs with Airflow processing 40GB daily
+- Built Django REST APIs serving 35k daily active users
+- Implemented FastAPI services with Redis caching, cutting latency by 28%
+
+SKILLS
+Python, Django, PostgreSQL, Redis, AWS
+
+EDUCATION
+B.Tech Computer Science, City Institute of Technology (2012 – 2016)

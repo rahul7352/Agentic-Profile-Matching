@@ -1,0 +1,30 @@
+Sneha Ghosh
+sneha.ghosh@example.com | +91 9914989790 | Chennai
+
+SUMMARY
+Java engineer with 7+ years of experience delivering reliable, well-tested software.
+
+EXPERIENCE
+Senior Backend Engineer — Lumen Digital (2022 – Present)
+- Designed Spring Boot microservices processing 8k transactions per hour
+- Mentored 6 junior engineers and led design reviews
+- Built Kafka event pipelines with exactly-once delivery for 20 services
+- Tuned PostgreSQL queries, reducing p95 latency by 49%
+
+Software Engineer — Quanta Soft (2019 – 2021)
+- Tuned PostgreSQL queries, reducing p95 latency by 57%
+- Mentored 13 junior engineers and led design reviews
+- Built Kafka event pipelines with exactly-once delivery for 4 services
+- Designed Spring Boot microservices processing 17k transactions per hour
+
+Java Developer — BlueFin Tech (2017 – 2018)
+- Containerised services with Docker and deployed to AWS, achieving 99.9% uptime
+- Tuned PostgreSQL queries, reducing p95 latency by 33%
+- Designed Spring Boot microservices processing 31k transactions per hour
+- Mentored 32 junior engineers and led design reviews
+
+SKILLS
+Java, Spring Boot, PostgreSQL, Kafka, Docker, Git
+
+EDUCATION
+B.Tech Computer Science, National Institute of Technology (2010 – 2014)

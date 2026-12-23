@@ -1,0 +1,22 @@
+Vikram Reddy
+vikram.reddy@example.com | +91 9610688128 | Pune
+
+SUMMARY
+Senior React expert with 10+ years of React, ReactJS and TypeScript experience building enterprise UIs.
+
+EXPERIENCE
+Software Engineer — Nimbus Labs (Dec 2024 – Present)
+- Designed Spring Boot microservices processing 21k transactions per hour
+- Mentored 9 junior engineers and led design reviews
+- Tuned PostgreSQL queries, reducing p95 latency by 36%
+
+Java Developer — Kestrel Software (May 2023 – Nov 2024)
+- Provided L2 support, resolving 260+ tickets monthly
+- Documented release processes and coordinated 33 deployments
+- Wrote and maintained SQL reports for 29 stakeholders
+
+SKILLS
+Java, Spring Boot, SQL, Git, TypeScript, React, ReactJS, React.js, Redux, GraphQL, Next.js, Jest, Kubernetes
+
+EDUCATION
+B.Tech Computer Science, Metro University (2013 – 2017)

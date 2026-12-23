@@ -1,0 +1,30 @@
+Sara Joshi
+sara.joshi@example.com | +91 9430168108 | Pune
+
+SUMMARY
+Frontend engineer with 5+ years of experience building React applications for large user bases.
+
+EXPERIENCE
+Senior Frontend Engineer — Helix Data (Jul 2024 – Present)
+- Integrated GraphQL APIs and optimized React rendering, reducing page load time by 60%
+- Partnered with design and product to ship 6 customer-facing features in React
+- Migrated legacy pages to React, improving Lighthouse performance score from 42 to 89
+- Led accessibility (WCAG) improvements across the checkout flow built in React
+
+Software Engineer (Frontend) — Polaris Travel (Jun 2022 – Jun 2024)
+- Led accessibility (WCAG) improvements across the checkout flow built in React
+- Implemented state management with Redux for a dashboard serving 40k daily users
+- Integrated GraphQL APIs and optimized React rendering, reducing page load time by 50%
+- Built and maintained a React and TypeScript component library adopted by 7 product teams, cutting UI delivery time by 52%
+
+Frontend Developer — Meridian Bank Tech (Jan 2021 – Apr 2022)
+- Migrated legacy pages to React, improving Lighthouse performance score from 70 to 96
+- Partnered with design and product to ship 19 customer-facing features in React
+- Implemented state management with Redux for a dashboard serving 6k daily users
+- Led accessibility (WCAG) improvements across the checkout flow built in React
+
+SKILLS
+React, JavaScript, HTML, CSS, Git, TypeScript, Jest, Docker, Next.js, Redux
+
+EDUCATION
+B.Tech Computer Science, State Engineering University (2012 – 2016)

@@ -1,0 +1,27 @@
+Mohit Agarwal
+mohit.agarwal@example.com | +91 9973522413 | Bengaluru
+
+SUMMARY
+Frontend engineer with 7+ years of experience building React applications for large user bases.
+
+EXPERIENCE
+Senior Full Stack Engineer — Sapphire Media (2024 – Present)
+- Raised front-end test coverage from 47% to 93% using Jest
+- Partnered with design and product to ship 26 customer-facing features in React
+- Led accessibility (WCAG) improvements across the checkout flow built in React
+
+Software Engineer — Redwood Apps (2022 – 2023)
+- Built Node.js REST APIs handling 16k requests per minute
+- Designed a GraphQL gateway in Node.js merging 15 services
+- Added CI/CD pipelines cutting release time by 33%
+
+Full Stack Developer — Pioneer Cloud (2018 – 2021)
+- Migrated legacy pages to React, improving Lighthouse performance score from 44 to 92
+- Raised front-end test coverage from 40% to 84% using Jest
+- Partnered with design and product to ship 29 customer-facing features in React
+
+SKILLS
+React, Node.js, SQL, JavaScript, Git, Redux, Docker, Jest, GraphQL
+
+EDUCATION
+B.Tech Computer Science, State Engineering University (2010 – 2014)

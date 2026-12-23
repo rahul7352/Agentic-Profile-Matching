@@ -1,0 +1,23 @@
+Pallavi Chopra
+pallavi.chopra@example.com | +91 9691112576 | Mumbai
+
+SUMMARY
+Frontend engineer with 4+ years of experience building React.js applications for large user bases.
+
+EXPERIENCE
+Software Engineer (Frontend) — Ironwood Logistics (Feb 2025 – Present)
+- Partnered with design and product to ship 13 customer-facing features in React.js
+- Implemented state management with Redux for a dashboard serving 16k daily users
+- Integrated REST APIs and optimized React.js rendering, reducing page load time by 26%
+- Raised front-end test coverage from 58% to 81% using Jest
+
+Frontend Developer — Polaris Travel (Sep 2022 – Jan 2025)
+- Built interactive pages with jQuery and JavaScript for internal tools used by 22k employees
+- Reduced bundle size by 15% by introducing webpack and code splitting
+- Maintained HTML/CSS templates and fixed 150+ cross-browser bugs
+
+SKILLS
+React.js, JavaScript, CSS, Git, TypeScript, Kubernetes, Docker, AWS
+
+EDUCATION
+B.Tech Computer Science, State Engineering University (2012 – 2016)

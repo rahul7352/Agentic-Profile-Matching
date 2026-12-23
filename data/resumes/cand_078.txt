@@ -1,0 +1,30 @@
+Pallavi Lopez
+pallavi.lopez@example.com | +91 9250275242 | Gurugram
+
+SUMMARY
+Data engineer with 5+ years of experience delivering reliable, well-tested software.
+
+EXPERIENCE
+Senior Data Scientist — Zephyr Analytics (2023 – Present)
+- Built pandas and Spark pipelines processing 6M rows daily
+- Deployed NLP models for ticket triage, saving 110 analyst hours weekly
+- Trained PyTorch models improving conversion prediction AUC from 0.70 to 0.89
+- Designed A/B tests that lifted retention by 31%
+
+Data Scientist — Summit Learning (2021 – 2022)
+- Deployed NLP models for ticket triage, saving 90 analyst hours weekly
+- Trained PyTorch models improving conversion prediction AUC from 0.66 to 0.90
+- Built pandas and Spark pipelines processing 20M rows daily
+- Designed A/B tests that lifted retention by 16%
+
+Data Analyst — Orbit Systems (2019 – 2020)
+- Deployed NLP models for ticket triage, saving 80 analyst hours weekly
+- Trained PyTorch models improving conversion prediction AUC from 0.53 to 0.90
+- Designed A/B tests that lifted retention by 19%
+- Built pandas and Spark pipelines processing 32M rows daily
+
+SKILLS
+Python, pandas, PyTorch, Spark, SQL
+
+EDUCATION
+B.Tech Computer Science, State Engineering University (2012 – 2016)

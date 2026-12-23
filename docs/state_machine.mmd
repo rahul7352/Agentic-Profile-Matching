@@ -1,0 +1,69 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	parse_jd(parse_jd)
+	extract_requirements(extract_requirements)
+	search_resumes(search_resumes)
+	rank_candidates(rank_candidates)
+	ask_for_criteria(ask_for_criteria)
+	generate_report(generate_report)
+	human_feedback(human_feedback)
+	classify_intent(classify_intent)
+	apply_refinement(apply_refinement)
+	compare_node(compare_node)
+	explain_node(explain_node)
+	candidate_node(candidate_node)
+	deep_dispatch(deep_dispatch)
+	analyze_candidate(analyze_candidate)
+	collect_deep(collect_deep)
+	final_gate(final_gate)
+	final_recommendation(final_recommendation)
+	chat_node(chat_node)
+	finalize(finalize)
+	lookup_node(lookup_node)
+	exclude_node(exclude_node)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> parse_jd;
+	analyze_candidate --> collect_deep;
+	apply_refinement -.-> human_feedback;
+	apply_refinement -.-> search_resumes;
+	ask_for_criteria --> human_feedback;
+	candidate_node --> human_feedback;
+	chat_node --> human_feedback;
+	classify_intent -.-> apply_refinement;
+	classify_intent -.-> candidate_node;
+	classify_intent -.-> chat_node;
+	classify_intent -.-> compare_node;
+	classify_intent -.-> deep_dispatch;
+	classify_intent -.-> exclude_node;
+	classify_intent -.-> explain_node;
+	classify_intent -.-> final_gate;
+	classify_intent -.-> finalize;
+	classify_intent -.-> generate_report;
+	classify_intent -.-> lookup_node;
+	collect_deep -.-> final_recommendation;
+	collect_deep -.-> generate_report;
+	compare_node --> human_feedback;
+	deep_dispatch -.-> analyze_candidate;
+	exclude_node -.-> human_feedback;
+	exclude_node -.-> rank_candidates;
+	explain_node --> human_feedback;
+	extract_requirements -.-> ask_for_criteria;
+	extract_requirements -.-> search_resumes;
+	final_gate -.-> deep_dispatch;
+	final_gate -.-> final_recommendation;
+	final_recommendation --> generate_report;
+	generate_report --> human_feedback;
+	human_feedback --> classify_intent;
+	lookup_node --> human_feedback;
+	parse_jd --> extract_requirements;
+	rank_candidates --> generate_report;
+	search_resumes --> rank_candidates;
+	finalize --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

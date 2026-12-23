@@ -1,0 +1,13 @@
+DevOps Engineer
+
+We are looking for a DevOps engineer to run our cloud platform.
+
+Requirements:
+- 4+ years of experience
+- Kubernetes and Docker in production
+- Terraform and AWS
+- CI/CD pipelines (Jenkins or GitHub Actions)
+
+Nice to have:
+- Python scripting
+- Kafka

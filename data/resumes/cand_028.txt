@@ -1,0 +1,24 @@
+Aditya Chopra
+aditya.chopra@example.com | +91 9764596673 | Pune
+
+SUMMARY
+Frontend engineer with 4+ years of experience building ReactJS applications for large user bases.
+
+EXPERIENCE
+Software Engineer (Frontend) — Cobalt Health (2024 – Present)
+- Led accessibility (WCAG) improvements across the checkout flow built in ReactJS
+- Integrated REST APIs and optimized ReactJS rendering, reducing page load time by 42%
+- Migrated legacy pages to ReactJS, improving Lighthouse performance score from 65 to 88
+- Raised front-end test coverage from 60% to 89% using Jest and React Testing Library
+
+Frontend Developer — Apex Retail Tech (2022 – 2023)
+- Raised front-end test coverage from 69% to 89% using Jest and React Testing Library
+- Led accessibility (WCAG) improvements across the checkout flow built in ReactJS
+- Integrated REST APIs and optimized ReactJS rendering, reducing page load time by 23%
+- Built and maintained a ReactJS component library adopted by 40 product teams, cutting UI delivery time by 15%
+
+SKILLS
+ReactJS, JavaScript, CSS, Git, Docker
+
+EDUCATION
+B.Tech Computer Science, City Institute of Technology (2012 – 2016)

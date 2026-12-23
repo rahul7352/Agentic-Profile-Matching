@@ -1,0 +1,17 @@
+Nikhil Tanaka
+nikhil.tanaka@example.com | +91 9107465786 | Pune
+
+SUMMARY
+Frontend engineer with 1+ years of experience building React applications for large user bases.
+
+EXPERIENCE
+Frontend Developer — Cobalt Health (Dec 2025 – Present)
+- Built and maintained a React component library adopted by 40 product teams, cutting UI delivery time by 49%
+- Led accessibility (WCAG) improvements across the checkout flow built in React
+- Migrated legacy pages to React, improving Lighthouse performance score from 57 to 82
+
+SKILLS
+React, JavaScript, HTML, CSS
+
+EDUCATION
+B.Tech Computer Science, Metro University (2016 – 2020)

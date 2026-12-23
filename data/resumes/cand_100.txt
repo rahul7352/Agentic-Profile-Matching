@@ -1,0 +1,22 @@
+Ishita Mishra
+ishita.mishra@example.com | +91 9307609924 | Chennai
+
+SUMMARY
+Senior React expert with 10+ years of React, ReactJS and TypeScript experience building enterprise UIs.
+
+EXPERIENCE
+Software Engineer — Kestrel Software (2025 – Present)
+- Tuned PostgreSQL queries, reducing p95 latency by 40%
+- Mentored 7 junior engineers and led design reviews
+- Designed Spring Boot microservices processing 6k transactions per hour
+
+Java Developer — BlueFin Tech (2022 – 2024)
+- Documented release processes and coordinated 15 deployments
+- Provided L2 support, resolving 390+ tickets monthly
+- Wrote and maintained SQL reports for 40 stakeholders
+
+SKILLS
+Java, Spring Boot, SQL, Git, TypeScript, React, ReactJS, React.js, Redux, GraphQL, Next.js, Jest, Kubernetes
+
+EDUCATION
+B.Tech Computer Science, Metro University (2015 – 2019)

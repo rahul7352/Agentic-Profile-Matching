@@ -1,0 +1,29 @@
+Daniel Novak
+daniel.novak@example.com | +91 9991731767 | Gurugram
+
+SUMMARY
+Frontend engineer with 7+ years of experience building React applications for large user bases.
+
+EXPERIENCE
+Senior Frontend Engineer — Apex Retail Tech (Sep 2022 – Present)
+- Partnered with design and product to ship 30 customer-facing features in React
+- Led accessibility (WCAG) improvements across the checkout flow built in React
+- Migrated legacy pages to React, improving Lighthouse performance score from 52 to 95
+- Implemented state management with Redux for a dashboard serving 9k daily users
+
+Software Engineer (Frontend) — Helix Data (Jan 2022 – Aug 2022)
+- Partnered with design and product to ship 25 customer-facing features in React
+- Migrated legacy pages to React, improving Lighthouse performance score from 46 to 95
+- Integrated REST APIs and optimized React rendering, reducing page load time by 16%
+
+Frontend Developer — Vertex Mobility (Apr 2019 – Oct 2021)
+- Raised front-end test coverage from 56% to 83% using Jest
+- Partnered with design and product to ship 25 customer-facing features in React
+- Led accessibility (WCAG) improvements across the checkout flow built in React
+- Migrated legacy pages to React, improving Lighthouse performance score from 53 to 93
+
+SKILLS
+React, JavaScript, HTML, CSS, Git, TypeScript, GraphQL, Next.js, Jest
+
+EDUCATION
+B.Tech Computer Science, Metro University (2009 – 2013)

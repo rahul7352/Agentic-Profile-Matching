@@ -1,0 +1,30 @@
+Pallavi Tiwari
+pallavi.tiwari@example.com | +91 9505395306 | Remote
+
+SUMMARY
+Data engineer with 5+ years of experience delivering reliable, well-tested software.
+
+EXPERIENCE
+Senior Data Scientist — Meridian Bank Tech (May 2025 – Present)
+- Trained PyTorch models improving conversion prediction AUC from 0.66 to 0.98
+- Designed A/B tests that lifted retention by 48%
+- Deployed NLP models for ticket triage, saving 90 analyst hours weekly
+- Built pandas and Spark pipelines processing 14M rows daily
+
+Data Scientist — Orbit Systems (Mar 2023 – Apr 2025)
+- Deployed NLP models for ticket triage, saving 280 analyst hours weekly
+- Trained PyTorch models improving conversion prediction AUC from 0.44 to 0.98
+- Designed A/B tests that lifted retention by 40%
+- Built pandas and Spark pipelines processing 27M rows daily
+
+Data Analyst — Quanta Soft (Nov 2021 – Feb 2023)
+- Trained PyTorch models improving conversion prediction AUC from 0.62 to 0.93
+- Built pandas and Spark pipelines processing 39M rows daily
+- Deployed NLP models for ticket triage, saving 380 analyst hours weekly
+- Designed A/B tests that lifted retention by 58%
+
+SKILLS
+Python, pandas, PyTorch, Spark, SQL
+
+EDUCATION
+B.Tech Computer Science, Metro University (2011 – 2015)

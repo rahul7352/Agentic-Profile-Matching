@@ -1,0 +1,22 @@
+Varun Lindberg
+varun.lindberg@example.com | +91 9388176727 | Mumbai
+
+SUMMARY
+Mobile engineer with 3+ years of experience delivering reliable, well-tested software.
+
+EXPERIENCE
+React Native Developer — Polaris Travel (2026 – Present)
+- Cut app crash rate by 27% through profiling and release monitoring
+- Shipped React Native apps with 220k+ downloads
+- Integrated native Swift and Kotlin modules into React Native apps
+
+Mobile Developer — Helix Data (2023 – 2025)
+- Integrated native Swift and Kotlin modules into React Native apps
+- Cut app crash rate by 40% through profiling and release monitoring
+- Shipped React Native apps with 190k+ downloads
+
+SKILLS
+React Native, Swift, Kotlin, JavaScript
+
+EDUCATION
+B.Tech Computer Science, State Engineering University (2015 – 2019)
