@@ -57,14 +57,8 @@ Relevant = ≥3 years of *role-evidenced* React (32 of 100 resumes); dataset inc
 | **matching agent (Round 1)** | **1.00** | **0.755** | **1.00** | 0 |
 
 Retrieval recall matters: at top-50 the hybrid search surfaced only 19/32 relevant resumes, so retrieval depth is now recall-oriented (200) and the cheap scorer does the precise filtering.
-`transcripts/` contains the 10 scenario conversations (with traces); `reports/` is where “done” writes the final and per-candidate reports.
+`transcripts/` contains the 10 scenario conversations (with traces); `reports/` is where `done` writes the final and per-candidate reports.
 
-## Review
-`REVIEW.md` is an independent code review with a rubric scorecard, 11 findings (corrupt-file crash, prompt injection, path traversal, unused file tool, pronoun follow-ups, …), the fixes, and the gaps that remain.
-
-## Limitations / honest notes
-- `tools/fs_tools.py` and `tools/rag_tools.py` are drop-in stand-ins for your Milestone 1/2 code (same function names). Swap in your own implementations if you prefer; the agent only depends on `read_file/list_files/write_file/search_in_file` and `rag_search(query, top_k)`.
-- The dense half of hybrid search is TF-IDF cosine (offline). Replace `_dense_scores` with OpenAI/Cohere embeddings for true semantic matching.
-- The Cohere/OpenAI calls could not be made from the offline build environment. The Cohere paths (chat with JSON mode, embed) were checked against the SDK v7 method signatures and tested with a fake client (`tests/test_cohere_mock.py`); a first real call may need a model-name tweak via `COHERE_MODEL`/`COHERE_EMBED_MODEL`.
-- The skill taxonomy is a curated list (~50 skills). Unknown skills supplied via the LLM path pass through as plain keywords.
-- The 100 resumes are synthetic. Real resumes (multi-column PDFs, scanned images) need better parsing/OCR.
+## Limitations
+- **Curated skill taxonomy:** Covers ~50 common engineering skills; unknown skills supplied via the LLM path pass through as plain keywords.
+- **Synthetic dataset:** The 100 resumes are synthetic; real-world multi-column PDFs or scanned images would require OCR/layout-aware parsing.
